@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Weather App</string>
+    <string name="error_message">An error occurred.</string>
+    <string name="retry">Retry</string>
 </resources>
