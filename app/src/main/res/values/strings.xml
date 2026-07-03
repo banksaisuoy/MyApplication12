@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Weather App</string>
+    <string name="refresh_weather_button">Refresh Weather</string>
+    <string name="sunny_description">Sunny</string>
+    <string name="city_san_francisco">San Francisco</string>
+    <string name="temperature_format">%1$d°F</string>
 </resources>
