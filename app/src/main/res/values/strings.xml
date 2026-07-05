@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="location_label">Location</string>
+    <string name="temperature_format">%1$s</string>
+    <string name="default_value">--</string>
+    <string name="default_temperature">--°C</string>
+    <string name="error_occurred">Error loading weather</string>
 </resources>
